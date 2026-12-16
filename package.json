@@ -1,0 +1,15 @@
+{
+  "name": "github-profile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-building GitHub profile README made of contribution squares",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/generate.mjs",
+    "photo": "node scripts/photo-to-grid.mjs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "sharp": "^0.35.6"
+  }
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="211" height="150" viewBox="0 0 211 150" role="img" aria-label="Project: balaXeth"><style>
+*{transform-box:fill-box}
+.txt{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.a{animation:fade 18s linear infinite both}
+@keyframes fade{0%{opacity:0}15%{opacity:1}85%{opacity:1}93%{opacity:0}100%{opacity:0}}
+.flip{animation:flip 18s linear infinite both;transform-origin:50% 50%}
+@keyframes flip{0%{transform:scaleX(0);opacity:0}4%{transform:scaleX(1);opacity:1}85%{transform:scaleX(1);opacity:1}93%{transform:scaleX(0);opacity:0}100%{transform:scaleX(0);opacity:0}}
+.drop{animation:drop 18s cubic-bezier(.2,.85,.3,1.12) infinite both}
+@keyframes drop{0%{transform:translateY(-130px);opacity:0}12%{transform:translateY(0);opacity:1}85%{transform:translateY(0);opacity:1}93%{opacity:0}100%{opacity:0}}
+.draw{stroke-dasharray:1;animation:draw 18s linear infinite both}
+@keyframes draw{0%{stroke-dashoffset:1}20%{stroke-dashoffset:0}85%{stroke-dashoffset:0;opacity:1}93%{stroke-dashoffset:0;opacity:0}100%{stroke-dashoffset:0;opacity:0}}
+</style><rect x="0.5" y="0.5" width="210" height="149" rx="14" fill="#161b22" stroke="#30363d"/><rect class="flip" style="animation-delay:.15s" x="18" y="19" width="9" height="9" rx="2" fill="#39d353"/><text class="txt a" style="animation-delay:.25s" x="34" y="28" font-size="14.5" font-weight="700" fill="#e6edf3">balaXeth</text><text class="txt a" style="animation-delay:0.45s" x="18" y="56" font-size="11.5" fill="#8b949e">Personal portfolio website</text><g class="a" style="animation-delay:.75s"><circle cx="22" cy="127" r="4" fill="#3178c6"/><text class="txt" x="32" y="131" font-size="11" fill="#8b949e">TypeScript</text></g><rect class="a" style="animation-delay:0.1s" x="18" y="136" width="10" height="4" rx="1" fill="#39d353"/><rect class="a" style="animation-delay:0.15s" x="32" y="136" width="10" height="4" rx="1" fill="#39d353"/><rect class="a" style="animation-delay:0.2s" x="46" y="136" width="10" height="4" rx="1" fill="#39d353"/><rect class="a" style="animation-delay:0.25s" x="60" y="136" width="10" height="4" rx="1" fill="#39d353"/><rect class="a" style="animation-delay:0.3s" x="74" y="136" width="10" height="4" rx="1" fill="#30363d"/></svg>

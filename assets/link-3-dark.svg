@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="52" viewBox="0 0 168 52" role="img" aria-label="LinkedIn link"><style>
+*{transform-box:fill-box}
+.txt{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.a{animation:fade 18s linear infinite both}
+@keyframes fade{0%{opacity:0}15%{opacity:1}85%{opacity:1}93%{opacity:0}100%{opacity:0}}
+.flip{animation:flip 18s linear infinite both;transform-origin:50% 50%}
+@keyframes flip{0%{transform:scaleX(0);opacity:0}4%{transform:scaleX(1);opacity:1}85%{transform:scaleX(1);opacity:1}93%{transform:scaleX(0);opacity:0}100%{transform:scaleX(0);opacity:0}}
+.drop{animation:drop 18s cubic-bezier(.2,.85,.3,1.12) infinite both}
+@keyframes drop{0%{transform:translateY(-130px);opacity:0}12%{transform:translateY(0);opacity:1}85%{transform:translateY(0);opacity:1}93%{opacity:0}100%{opacity:0}}
+.draw{stroke-dasharray:1;animation:draw 18s linear infinite both}
+@keyframes draw{0%{stroke-dashoffset:1}20%{stroke-dashoffset:0}85%{stroke-dashoffset:0;opacity:1}93%{stroke-dashoffset:0;opacity:0}100%{stroke-dashoffset:0;opacity:0}}
+</style><rect x="0.5" y="0.5" width="167" height="51" rx="14" fill="#161b22" stroke="#30363d"/><g class="flip" style="animation-delay:0.4s"><text class="txt" x="46" y="31" font-size="13" font-weight="600" fill="#e6edf3">LinkedIn</text></g></svg>

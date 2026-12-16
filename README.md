@@ -1,21 +1,115 @@
-# 💫 About Me:
-HI 👋 i am Bala Murugan<br>Designer/Developer<br>AI 🔁 Web 🔁Web3
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+<img src="assets/header-light.svg" width="880" alt="Bala Murugan profile header">
+</picture>
+</p>
 
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
+<img src="assets/about-light.svg" width="880" alt="About me">
+</picture>
+</p>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/balaxeth) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/balaxeth) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/balaxeth-a3ba20240) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/balaxeth) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/balaxeth) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/balaxeth) 
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+<img src="assets/stack-light.svg" width="880" alt="Tech stack">
+</picture>
+</p>
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=flat-square&logo=solidity&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat-square&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat-square&logo=netlify&logoColor=#00C7B7) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) ![Three js](https://img.shields.io/badge/threejs-black?style=flat-square&logo=three.js&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=flat-square&logo=web3.js&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=flat-square&logo=WordPress&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat-square&logo=vite&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat-square&logo=next.js&logoColor=white) ![Ant-Design](https://img.shields.io/badge/-AntDesign-%230170FE?style=flat-square&logo=ant-design&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat-square&logo=npm&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white) ![Remix](https://img.shields.io/badge/remix-%23000.svg?style=flat-square&logo=remix&logoColor=white) ![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=flat-square&logo=daisyui&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=flat-square&logo=chakraui&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) ![CockroachLabs](https://img.shields.io/badge/Cockroach%20Labs-6933FF?style=flat-square&logo=Cockroach%20Labs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat-square&logo=figma&logoColor=white) ![Inkscape](https://img.shields.io/badge/Inkscape-e0e0e0?style=flat-square&logo=inkscape&logoColor=080A13) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat-square&logo=adobe%20photoshop&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=flat-square&logo=framer&logoColor=blue) ![OpenSea](https://img.shields.io/badge/OpenSea-%232081E2.svg?style=flat-square&logo=opensea&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=bala0o8o0&theme=blue-green&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=bala0o8o0&theme=blue-green&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=bala0o8o0&theme=blue-green&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+<img src="assets/stats-light.svg" width="880" alt="GitHub stats">
+</picture>
+</p>
 
-### 😂 Dev Meme
-<img src='https://randommeme-five.vercel.app/' style="height: 400px;"/>
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+<img src="assets/languages-light.svg" width="880" alt="Languages">
+</picture>
+</p>
 
----
-[![](https://visitcount.itsvg.in/api?id=bala0o8o0&icon=0&color=3)](https://visitcount.itsvg.in)
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg">
+<img src="assets/streak-light.svg" width="880" alt="Contribution streak">
+</picture>
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+<a href="https://github.com/Bala0o8o0/balaXeth">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.svg">
+<img src="assets/project-1-light.svg" width="206" alt="balaXeth">
+</picture>
+</a>
+&nbsp;
+<a href="https://github.com/Bala0o8o0/ContractGuardianAi">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/project-2-dark.svg">
+<img src="assets/project-2-light.svg" width="206" alt="ContractGuardianAi">
+</picture>
+</a>
+&nbsp;
+<a href="https://github.com/Bala0o8o0/lumina-tryon">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/project-3-dark.svg">
+<img src="assets/project-3-light.svg" width="206" alt="lumina-tryon">
+</picture>
+</a>
+&nbsp;
+<a href="https://github.com/Bala0o8o0/MetaGoblinz-Scribbler-Ai">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/project-4-dark.svg">
+<img src="assets/project-4-light.svg" width="206" alt="MetaGoblinz">
+</picture>
+</a>
+</p>
+
+<p align="center">
+<a href="https://instagram.com/balaxeth">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/link-1-dark.svg">
+<img src="assets/link-1-light.svg" width="168" alt="Instagram">
+</picture>
+</a>
+&nbsp;
+<a href="https://github.com/Bala0o8o0">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/link-2-dark.svg">
+<img src="assets/link-2-light.svg" width="168" alt="GitHub">
+</picture>
+</a>
+&nbsp;
+<a href="https://linkedin.com/in/balaxeth-a3ba20240">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/link-3-dark.svg">
+<img src="assets/link-3-light.svg" width="168" alt="LinkedIn">
+</picture>
+</a>
+&nbsp;
+<a href="https://x.com/balaXeth">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/link-4-dark.svg">
+<img src="assets/link-4-light.svg" width="168" alt="X">
+</picture>
+</a>
+&nbsp;
+<a href="https://balaxeth.vercel.app/">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/link-5-dark.svg">
+<img src="assets/link-5-light.svg" width="168" alt="Website">
+</picture>
+</a>
+</p>
+
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+<img src="assets/footer-light.svg" width="880" alt="git push origin main">
+</picture>
+</p>
